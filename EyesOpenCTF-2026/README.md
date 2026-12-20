@@ -1,6 +1,6 @@
 # EyesOpenCTF 2026
 
-This folder contains seven challenge write-ups converted from the supplied PDFs to Markdown. Each write-up preserves the artifact details, recovery commands or scripts, flags, and validation notes from its source.
+This folder contains seven challenge write-ups converted from the supplied PDFs to Markdown. Each write-up preserves the artifact details, recovery commands or scripts, flags, and validation notes from its source. Played with team [3p1t0m3](https://ctftime.org/team/426943).
 
 ## Challenges
 
